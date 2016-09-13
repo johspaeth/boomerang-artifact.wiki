@@ -12,6 +12,6 @@ A first simple query triggers a query on a local variable (with empty field grap
 The second examples shows how a query with an access graph can be triggered.
 The third and fourth example show how the client-driven context-resolution produces different results.
 
-`exampleTarget` - Three example program which are analysed. These can be modified to further experiment with the analysis and it's results.
+`exampleTarget` - Three example program which are analysed. These can be modified to further experiment with the analysis and its results.
 
       
